@@ -11,9 +11,9 @@ class MainViewModel : ViewModel() {
 
     private val defaultUser = User(
         id = 1L,
-        fullName = "Mary Chirwa",
+        fullName = "Bright Mutholo",
         studentId = "STU-0001",
-        email = "mary@example.com",
+        email = "brightmutholo.makumbo@gmail.com",
         phone = "+265 999 123 456"
     )
 
@@ -31,7 +31,7 @@ class MainViewModel : ViewModel() {
             type = ItemType.FOUND,
             status = ItemStatus.FOUND,
             reporterId = 1L,
-            reporterName = "Mary Chirwa",
+            reporterName = "Bright Mutholo",
             reporterPhone = "+265 999 123 456"
         ),
         Item(
@@ -44,7 +44,7 @@ class MainViewModel : ViewModel() {
             type = ItemType.LOST,
             status = ItemStatus.LOST,
             reporterId = 1L,
-            reporterName = "Mary Chirwa",
+            reporterName = "Bright Mutholo",
             reporterPhone = "+265 999 123 456"
         ),
         Item(
@@ -70,7 +70,7 @@ class MainViewModel : ViewModel() {
             type = ItemType.LOST,
             status = ItemStatus.LOST,
             reporterId = 1L,
-            reporterName = "Mary Chirwa",
+            reporterName = "Bright Mutholo",
             reporterPhone = "+265 999 123 456"
         ),
         Item(
@@ -83,7 +83,7 @@ class MainViewModel : ViewModel() {
             type = ItemType.LOST,
             status = ItemStatus.RECOVERED,
             reporterId = 1L,
-            reporterName = "Mary Chirwa",
+            reporterName = "Bright Mutholo",
             reporterPhone = "+265 999 123 456"
         )
     )
